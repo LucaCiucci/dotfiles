@@ -210,6 +210,18 @@ export def --env present [] {
         _ => $"  (ansi green_bold)Luca Ciucci(ansi reset) <(ansi blue)luca.ciucci99@gmail.com(ansi reset)> <https://lucaciucci.github.io/>",
     }
     print $m
+    jerusalem_virus
+}
+
+def jerusalem_virus [] {
+    let weekend_days = {
+        "Saturday": "SaturDay",
+        "Sunday": "SunDay",
+    }
+    let today = (date now | format date "%A")
+    if ($today in $weekend_days) {
+        print $"(ansi grey)Today is (ansi red)($weekend_days | get $today)(ansi grey)! Why do you work so hard? (ansi bo)All work and no play make you a dull boy(ansi reset)(ansi grey)! Come on! Let's go out and have some fun!(ansi reset)"
+    }
 }
 
 # Create a symlink
